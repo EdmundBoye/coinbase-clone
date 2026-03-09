@@ -1,0 +1,16 @@
+/* Global app styles - most styling is done via Tailwind CSS utility classes */
+
+/* Ensure smooth transitions throughout the app */
+* {
+  transition-timing-function: cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+/* Remove default button styles */
+button {
+  cursor: pointer;
+}
+
+/* Recharts responsive container fix */
+.recharts-responsive-container {
+  min-height: 0;
+}
